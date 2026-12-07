@@ -356,8 +356,11 @@
 | 348 | CND Film Discovery Channel | IPv4 直链 | <http://38.75.136.137:98/gslb/dsdqpub/fxzl.m3u8?auth=testpub> |
 | 349 | CCTV-4 America (576p) | cdnbarinas.tvzamora.com | <https://cdnbarinas.tvzamora.com/cctv/index.m3u8> |
 | 350 | Xinjiang TV 5 | IPv4 直链 | <http://120.70.60.179:9901/tsfile/live/1002_1.m3u8?key=txiptv&playlive=1&authid=0> |
+| 351 | Xiamen Star TV China | ip1.xiaomidadi.cn:8004 | <http://ip1.xiaomidadi.cn:8004/pull/7PXtTuHrH6KsOblC/hls.m3u8> |
+| 352 | Fujian Children's Channel | ip1.xiaomidadi.cn:8004 | <http://ip1.xiaomidadi.cn:8004/pull/gxKimx73f16rgA4w/hls.m3u8> |
+| 353 | Fujian Straits TV | ip1.xiaomidadi.cn:8004 | <http://ip1.xiaomidadi.cn:8004/pull/Jz1noGIw0vdIts18/hls.m3u8> |
 
-Updated at **12/6/2026 1:51:03 PM**
+Updated at **12/7/2026 2:16:02 PM**
 
 ## 使用说明
 
