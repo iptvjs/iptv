@@ -131,7 +131,7 @@
 | 123 | 百视通体育6 | pi.0472.org | <https://pi.0472.org/hls/sport6.m3u8> |
 | 124 | 百视通体育7 | pi.0472.org | <https://pi.0472.org/hls/sport7.m3u8> |
 
-Updated at **12/10/2026 9:00:32 PM**
+Updated at **12/11/2026 9:42:55 PM**
 
 ## 使用说明
 
