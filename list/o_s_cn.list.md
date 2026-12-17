@@ -52,7 +52,7 @@
 | 44 | Guangzhou TV | tencentplaybusiness.gztv.com | <https://tencentplaybusiness.gztv.com/live/zonghes.m3u8> |
 | 45 | Harbin Comprehensive News Channel | stream.hrbtv.net | <https://stream.hrbtv.net/xwzh/playlist.m3u8?_upt=ef41dd531755913594> |
 | 46 | Harbin Movie Channel | stream.hrbtv.net | <https://stream.hrbtv.net/yspd/playlist.m3u8> |
-| 47 | Hebei TV (2160p) | event.pull.hebtv.com | <https://event.pull.hebtv.com/live/live101.m3u8> |
+| 47 | Hebei TV (540p) | restream.pdtvhd.com | <https://restream.pdtvhd.com/memfs/1db8c005-9365-4b32-94a4-3736987b5646.m3u8> |
 | 48 | Hunan Economy Channel | p8.vzan.com | <https://p8.vzan.com/slowlive/415983998730568937/live.m3u8> |
 | 49 | Hunan TV (2160p) | hlsal-ldvt.qing.mgtv.com | <http://hlsal-ldvt.qing.mgtv.com/nn_live/nn_x64/dWlwPTEyNy4wLjAuMSZ1aWQ9cWluZy1jbXMmbm5fdGltZXpvbmU9OCZjZG5leF9pZD1hbF9obHNfbGR2dCZ1dWlkPTliODY4NmU5ZTM2YzYwMmMmZT02OTE0NjA0JnY9MSZpZD1ITldTWkdTVCZzPTcwN2RiYTc2YzJjNmJmMTQ4MmUyZGYzOWU2NWM3YWFi/HNWSZGST.m3u8> |
 | 50 | Jiangsu Public & News Channel | 荔枝网 | <https://jiangning-tv-playing-t.cm.jstv.com/jiangning-tv/jnxwzh.m3u8> |
@@ -362,7 +362,7 @@
 | 354 | CETV-3 | IPv4 直链 | <http://38.75.136.137:98/gslb/dsdqpub/cetv3.m3u8?auth=testpub> |
 | 355 | Hunan Entertainment Channel | IPv4 直链 | <http://192.151.150.154/live/hnyl.m3u8> |
 
-Updated at **12/16/2026 7:00:00 PM**
+Updated at **12/17/2026 12:41:05 PM**
 
 ## 使用说明
 
