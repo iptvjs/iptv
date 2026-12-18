@@ -16,7 +16,7 @@
 | 8 | Beijing Satellite TV HD (1080p) | go.bkpcp.top | <http://go.bkpcp.top/mg/bjws> |
 | 9 | Bingtuan Satellite TV (540p) [Not 24/7] | IPv4 直链 | <http://112.25.48.68/live/program/live/btws/1300000/mnf.m3u8> |
 | 10 | Bread TV (720p) | video.bread-tv.com:8091 | <https://video.bread-tv.com:8091/hls-live24/online/index.m3u8> |
-| 11 | BRTV Kaku Childrens Channel | IPv4 直链 | <http://223.111.191.105/downflv.brtvcloud.com/kkkkasd/winfr.m3u8> |
+| 11 | BRTV Kaku Childrens Channel (1080p) | IPv4 直链 | <http://221.120.140.115:8000/play/a01f> |
 | 12 | CCTV+ 1 (600p) [Not 24/7] | CCTV+ | <https://cd-live-stream.news.cctvplus.com/live/smil:CHANNEL1.smil/playlist.m3u8> |
 | 13 | CCTV+ 2 (600p) [Not 24/7] | CCTV+ | <https://cd-live-stream.news.cctvplus.com/live/smil:CHANNEL2.smil/playlist.m3u8> |
 | 14 | CCTV-1 (720p) | IPv4 直链 | <http://74.91.26.218:82/live/cctv1hd.m3u8> |
@@ -170,7 +170,7 @@
 | 162 | Zhejiang Minsheng Leisure | 浙江广播电视集团 | <rtmp://splay-qukan.cztv.com/live/1792059771757250?auth_key=1886667772-951bbd2034684d73940470ed3eebc32a-0-adc4291abba5c186e3ead67a1683e790> |
 | 163 | Zhejiang Satellite TV (1080p) | IPv4 直链 | <http://39.134.115.163:8080/PLTV/88888910/224/3221225703/index.m3u8> |
 
-Updated at **12/17/2026 12:41:05 PM**
+Updated at **12/18/2026 11:57:19 AM**
 
 ## 使用说明
 
