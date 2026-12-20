@@ -362,7 +362,7 @@
 | 354 | CETV-3 | IPv4 直链 | <http://38.75.136.137:98/gslb/dsdqpub/cetv3.m3u8?auth=testpub> |
 | 355 | Hunan Entertainment Channel | IPv4 直链 | <http://192.151.150.154/live/hnyl.m3u8> |
 
-Updated at **12/19/2026 11:53:27 AM**
+Updated at **12/20/2026 11:41:09 AM**
 
 ## 使用说明
 
