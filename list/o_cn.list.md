@@ -78,7 +78,7 @@
 | 70 | Guangdong Satellite TV | h5cul1yar48um3t.wcetv.com | <https://h5cul1yar48um3t.wcetv.com/hls/gdsatellite.m3u8> |
 | 71 | Guangxi Variety & Travel Channel | IPv4 直链 | <http://111.59.24.227:8181/tsfile/live/1001_1.m3u8?authid=0&key=txiptv&playlive=1> |
 | 72 | Guangzhou TV | tencentplaybusiness.gztv.com | <https://tencentplaybusiness.gztv.com/live/zonghes.m3u8> |
-| 73 | Guizhou TV (576p) | IPv4 直链 | <http://183.207.248.71/gitv/live1/G_GUIZHOU/G_GUIZHOU> |
+| 73 | Guizhou TV (2160p) | gc6b9g2jvpee.gzstv.com | <https://gc6b9g2jvpee.gzstv.com/live/20261203zbtest_4K.m3u8> |
 | 74 | Harbin Comprehensive News Channel | stream.hrbtv.net | <https://stream.hrbtv.net/xwzh/playlist.m3u8?_upt=ef41dd531755913594> |
 | 75 | Harbin Movie Channel | stream.hrbtv.net | <https://stream.hrbtv.net/yspd/playlist.m3u8> |
 | 76 | Hebei TV (540p) | restream.pdtvhd.com | <https://restream.pdtvhd.com/memfs/1db8c005-9365-4b32-94a4-3736987b5646.m3u8> |
@@ -170,7 +170,7 @@
 | 162 | Zhejiang Minsheng Leisure | 浙江广播电视集团 | <rtmp://splay-qukan.cztv.com/live/1792059771757250?auth_key=1886667772-951bbd2034684d73940470ed3eebc32a-0-adc4291abba5c186e3ead67a1683e790> |
 | 163 | Zhejiang Satellite TV (1080p) | IPv4 直链 | <http://39.134.115.163:8080/PLTV/88888910/224/3221225703/index.m3u8> |
 
-Updated at **12/20/2026 11:41:09 AM**
+Updated at **12/21/2026 11:58:40 AM**
 
 ## 使用说明
 

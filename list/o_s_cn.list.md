@@ -361,8 +361,9 @@
 | 353 | Fujian Straits TV | ip1.xiaomidadi.cn:8004 | <http://ip1.xiaomidadi.cn:8004/pull/Jz1noGIw0vdIts18/hls.m3u8> |
 | 354 | CETV-3 | IPv4 直链 | <http://38.75.136.137:98/gslb/dsdqpub/cetv3.m3u8?auth=testpub> |
 | 355 | Hunan Entertainment Channel | IPv4 直链 | <http://192.151.150.154/live/hnyl.m3u8> |
+| 356 | Guizhou TV (2160p) | gc6b9g2jvpee.gzstv.com | <https://gc6b9g2jvpee.gzstv.com/live/20261203zbtest_4K.m3u8> |
 
-Updated at **12/20/2026 11:41:09 AM**
+Updated at **12/21/2026 11:58:40 AM**
 
 ## 使用说明
 
