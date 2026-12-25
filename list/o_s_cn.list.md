@@ -364,7 +364,7 @@
 | 356 | Hunan Politics & Law Channel | 奥点云 | <https://35848-live.hlsplay.aodianyun.com/guangdianyun_35848/tv_channel_348.m3u8?auth_key=1827562234-0-0-3a3362dd1bca568e5559d54214246b2d&extra_key=L5knV2eac1t9qWpBm7xrAnivXAkS6PPtFET3cVPD1uJ9CNJVagjyqkbvFCi261BeJL1hcFhLqBQSMyYb6-cXhEUTjcnI21o0QsWJpQeCib2FBvBy8ArTooN5Pn5uwsYRXNN8MmQtxmjGfTQI24x69QMi3zE3YhoxAOaz5nWy8GA> |
 | 357 | Harbin Movie Channel | livenew.bingchengxinwen.cn | <http://livenew.bingchengxinwen.cn/yspd_sd/sd/live.m3u8> |
 
-Updated at **12/24/2026 12:54:22 PM**
+Updated at **12/25/2026 12:40:40 PM**
 
 ## 使用说明
 
