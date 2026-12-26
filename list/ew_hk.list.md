@@ -6,12 +6,12 @@
 
 | No. | Channel Name | From | Source |
 | --- | ------------ | ---- | ------ |
-| 1 | [HD]videoland movie | stream1.freetv.fun | <https://stream1.freetv.fun/92c59498868610b5aed173c0f1d0a56406e97710e3e2b54184474b35ffa73d90.ctv> |
-| 2 | [BD]翡翠 | stream1.freetv.fun | <https://stream1.freetv.fun/ad698c68f995a760534e836438ea8e8bc65abf16cd0ed1d6b8e005cd9b90913c.m3u8> |
+| 1 | [VGA]harbin movie channel | stream1.freetv.fun | <https://stream1.freetv.fun/94be5ea815f654a16d914c4c2f3ba36aeef4d60936e2094822c36a63bd402e8d.m3u8> |
+| 2 | [SD]翡翠 | stream1.freetv.fun | <https://stream1.freetv.fun/b1128a129ebb9fd5ddde711ab565c82831400d80e5aa6aa9822e6c1b33ed95c5.m3u8> |
 | 3 | [BD]凤凰中文 | stream1.freetv.fun | <https://stream1.freetv.fun/a46f52861e9ace633f2259316777ba8dbeeaffc6dc31608c64a6b0896cb10839.ctv> |
 | 4 | [BD]凤凰资讯 | stream1.freetv.fun | <https://stream1.freetv.fun/320c213f4bb29b607f6c659b2a94918fc7f922c996ede3738fdff2ab9bd90217.ctv> |
 
-Updated at **12/25/2026 12:40:40 PM**
+Updated at **12/26/2026 12:38:10 PM**
 
 ## 使用说明
 
