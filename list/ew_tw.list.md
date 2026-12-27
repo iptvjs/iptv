@@ -8,7 +8,7 @@
 | --- | ------------ | ---- | ------ |
 | 1 | [VGA]中天新闻 | stream1.freetv.fun | <https://stream1.freetv.fun/966a882718752fcf477567b8ecca5a53feb6bbf6b7e60a8d1030f9be6892c25d.m3u8> |
 
-Updated at **12/26/2026 12:38:10 PM**
+Updated at **12/27/2026 12:21:51 PM**
 
 ## 使用说明
 

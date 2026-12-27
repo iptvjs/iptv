@@ -11,7 +11,7 @@
 | 3 | [BD]凤凰中文 | stream1.freetv.fun | <https://stream1.freetv.fun/a46f52861e9ace633f2259316777ba8dbeeaffc6dc31608c64a6b0896cb10839.ctv> |
 | 4 | [BD]凤凰资讯 | stream1.freetv.fun | <https://stream1.freetv.fun/320c213f4bb29b607f6c659b2a94918fc7f922c996ede3738fdff2ab9bd90217.ctv> |
 
-Updated at **12/26/2026 12:38:10 PM**
+Updated at **12/27/2026 12:21:51 PM**
 
 ## 使用说明
 

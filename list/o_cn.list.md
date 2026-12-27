@@ -76,7 +76,7 @@
 | 68 | Fujian Comprehensive Channel | IPv4 直链 | <http://120.39.52.202:5140/福建综合> |
 | 69 | Fujian Straits TV | ip1.xiaomidadi.cn:8004 | <http://ip1.xiaomidadi.cn:8004/pull/Jz1noGIw0vdIts18/hls.m3u8> |
 | 70 | Golden Eagle Cartoon (576p) | 中国移动江苏 | <http://223.110.245.145/ott.js.chinamobile.com/PLTV/3/224/3221226303/index.m3u8> |
-| 71 | Guangdong Satellite TV | h5cul1yar48um3t.wcetv.com | <https://h5cul1yar48um3t.wcetv.com/hls/gdsatellite.m3u8> |
+| 71 | Guangdong Satellite TV [Not 24/7] | h5cul1yar48um3t.wcetv.com | <https://h5cul1yar48um3t.wcetv.com/hls/gdsatellite.m3u8> |
 | 72 | Guangxi Variety & Travel Channel | IPv4 直链 | <http://111.59.24.227:8181/tsfile/live/1001_1.m3u8?authid=0&key=txiptv&playlive=1> |
 | 73 | Guangzhou TV | tencentplaybusiness.gztv.com | <https://tencentplaybusiness.gztv.com/live/zonghes.m3u8> |
 | 74 | Guizhou TV (2160p) | gc6b9g2jvpee.gzstv.com | <https://gc6b9g2jvpee.gzstv.com/live/20261203zbtest_4K.m3u8> |
@@ -170,7 +170,7 @@
 | 162 | Zhejiang Minsheng Leisure | 浙江广播电视集团 | <rtmp://splay-qukan.cztv.com/live/1792059771757250?auth_key=1886667772-951bbd2034684d73940470ed3eebc32a-0-adc4291abba5c186e3ead67a1683e790> |
 | 163 | Zhejiang Satellite TV (1080p) | IPv4 直链 | <http://39.134.115.163:8080/PLTV/88888910/224/3221225703/index.m3u8> |
 
-Updated at **12/26/2026 12:38:10 PM**
+Updated at **12/27/2026 12:21:51 PM**
 
 ## 使用说明
 
