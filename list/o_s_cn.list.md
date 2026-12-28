@@ -362,8 +362,9 @@
 | 354 | 黑龙卫视 (1080p) | IPv4 直链 | <http://223.110.243.169/PLTV/3/224/3221227252/index.m3u8> |
 | 355 | 黑龙江 (1080p) | 中国移动江苏 | <http://223.110.245.161/ott.js.chinamobile.com/PLTV/3/224/3221227492/index.m3u8> |
 | 356 | 黑龙江卫 (1080p) | IPv4 直链 | <http://183.207.248.71/cntv/live1/HD-2500k-1080P-heilongjiangstv/HD-2500k-1080P-heilongjiangstv> |
+| 357 | Harbin Lifestyle Channel | livenew.bingchengxinwen.cn | <http://livenew.bingchengxinwen.cn/shpd_sd/sd/live.m3u8> |
 
-Updated at **12/27/2026 12:21:51 PM**
+Updated at **12/28/2026 12:49:24 PM**
 
 ## 使用说明
 
