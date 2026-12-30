@@ -13,7 +13,7 @@
 | 5 | Anshun Comprehensive News Channel | hplayer1.juyun.tv | <https://hplayer1.juyun.tv/camera/154379194.m3u8> |
 | 6 | Baicheng TV | 吉林广播电视台 | <https://stream2.jlntv.cn/baicheng1/sd/live.m3u8> |
 | 7 | Beijing Satellite TV [Not 24/7] | ivi.bupt.edu.cn | <http://ivi.bupt.edu.cn/hls/btv1.m3u8> |
-| 8 | Beijing Satellite TV HD (1080p) | go.bkpcp.top | <http://go.bkpcp.top/mg/bjws> |
+| 8 | Beijing Satellite TV HD (2160p) | IPv4 直链 | <http://114.239.70.69:5180/TVOD/play/%E5%8C%97%E4%BA%AC%E5%8D%AB%E8%A7%864KHDR> |
 | 9 | Bingtuan Satellite TV (540p) [Not 24/7] | IPv4 直链 | <http://112.25.48.68/live/program/live/btws/1300000/mnf.m3u8> |
 | 10 | Bread TV (720p) | video.bread-tv.com:8091 | <https://video.bread-tv.com:8091/hls-live24/online/index.m3u8> |
 | 11 | BRTV Kaku Childrens Channel (1080p) | IPv4 直链 | <http://221.120.140.115:8000/play/a01f> |
@@ -171,7 +171,7 @@
 | 163 | Zhejiang Minsheng Leisure | 浙江广播电视集团 | <rtmp://splay-qukan.cztv.com/live/1792059771757250?auth_key=1886667772-951bbd2034684d73940470ed3eebc32a-0-adc4291abba5c186e3ead67a1683e790> |
 | 164 | Zhejiang Satellite TV (1080p) | IPv4 直链 | <http://39.134.115.163:8080/PLTV/88888910/224/3221225703/index.m3u8> |
 
-Updated at **12/29/2026 1:56:34 PM**
+Updated at **12/30/2026 12:57:58 PM**
 
 ## 使用说明
 
