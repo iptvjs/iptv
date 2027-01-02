@@ -132,7 +132,7 @@
 | 124 | 家有购物 | pi.0472.org | <https://pi.0472.org/cbn/jygw.m3u8> |
 | 125 | 央广购物 | pi.0472.org | <https://pi.0472.org/cbn/yggw.m3u8> |
 
-Updated at **1/1/2027 1:23:51 PM**
+Updated at **1/2/2027 12:52:53 PM**
 
 ## 使用说明
 

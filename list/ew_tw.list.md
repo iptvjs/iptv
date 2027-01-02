@@ -21,7 +21,7 @@
 | 13 | [HD]人间卫视 | stream1.freetv.fun | <https://stream1.freetv.fun/9f76ad62b7ac59970b10e209f250df382971823ed12f12459c11d5ca71e0d7b9.ctv> |
 | 14 | [BD]juwelo | stream1.freetv.fun | <https://stream1.freetv.fun/d4691480c6905ba8ed127c9295b91a58fedfa044f54c6ca26bfc5a62b84e40f1.m3u8> |
 
-Updated at **1/1/2027 1:23:51 PM**
+Updated at **1/2/2027 12:52:53 PM**
 
 ## 使用说明
 

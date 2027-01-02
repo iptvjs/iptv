@@ -25,7 +25,7 @@
 | 17 | 龙井 | 吉林广播电视台 | <http://stream8.jlntv.cn/ljtv/sd/live.m3u8?zjild> |
 | 18 | 2026-06-18 00:16:17 | vd2.bdstatic.com | <https://vd2.bdstatic.com/mda-sctj0f6r4u1bpebc/1080p/cae_h264/1774706523506678171/mda-sctj0f6r4u1bpebc.mp4> |
 
-Updated at **1/1/2027 1:23:51 PM**
+Updated at **1/2/2027 12:52:53 PM**
 
 ## 使用说明
 
